@@ -1,0 +1,7 @@
+install :
+1. numpy
+2. matlplotlib
+
+import :
+1. FuncAnimation
+2. FFMpegWriter
